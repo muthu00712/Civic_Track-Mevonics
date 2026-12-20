@@ -1,0 +1,7 @@
+@import "tailwindcss";
+body{
+  background:linear-gradient(135deg,#EEF4FF 0%,#F8FAFC 48%,#ECFDF5 100%);
+  min-height:100vh;
+  color:#334155;
+  font-family:Inter,system-ui,sans-serif;
+}
